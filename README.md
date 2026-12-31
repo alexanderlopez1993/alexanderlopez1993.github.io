@@ -1,0 +1,1 @@
+Documentation-only static draft; no account, credential, source media, workflow code or private data. Public release requires approval; verify official privacy requirements and actual implementation before launch.
